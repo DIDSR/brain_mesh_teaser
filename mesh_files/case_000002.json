@@ -1,0 +1,577 @@
+{
+  "aneurysm_count": 1,
+  "aneurysm_diameters_mm": [
+    11.363087837944553
+  ],
+  "aneurysms": [
+    {
+      "id": 17,
+      "segment": "calcarine_right",
+      "segment_name": "calcarine_right",
+      "anatomical_branch_id": 17,
+      "use_named_segment_path": true,
+      "placement": {
+        "sampling_origin": {
+          "junction_with": "medial_occipital_P2_right"
+        }
+      },
+      "branch_group": "Right PCA",
+      "distance_distribution": {
+        "type": "normal",
+        "mean": 0,
+        "std": 0.4,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "distance": 0.3296975743071876,
+      "size": 10.815226355355328,
+      "angle": 121.66630162773025,
+      "radial_position_distribution": {
+        "type": "uniform",
+        "min": 0,
+        "max": 1
+      },
+      "radial_constraints": {
+        "min_protrusion_fraction": 0.1,
+        "min_overlap_mm": 0.05
+      },
+      "radial_position": 0.6777228173805366
+    }
+  ],
+  "resolved_aneurysm_geometry": {
+    "AneurysmID": [
+      0
+    ],
+    "AneurysmSegmentID": [
+      34
+    ],
+    "AneurysmBranchID": [
+      17
+    ],
+    "AneurysmBranchName": [
+      "calcarine_right"
+    ],
+    "AneurysmDistance": [
+      0.3296975743071876
+    ],
+    "AneurysmDistanceInput": [
+      0.3296975743071876
+    ],
+    "AneurysmDistanceFromEnd": [
+      0
+    ],
+    "AneurysmSegmentStartPointID": [
+      5814
+    ],
+    "AneurysmSegmentEndPointID": [
+      6585
+    ],
+    "AneurysmSegmentPathLength": [
+      41.63204630335037
+    ],
+    "AneurysmDistanceAlongSegment": [
+      13.725984679659135
+    ],
+    "AneurysmDiameterMM": [
+      11.363087837944553
+    ],
+    "AneurysmAngleDegrees": [
+      121.66630162773025
+    ],
+    "AneurysmRadialPosition": [
+      0.6777228173805366
+    ],
+    "AneurysmLocalVesselRadius": [
+      0.9975511974911447
+    ],
+    "AneurysmBlend": [
+      0.05
+    ],
+    "AneurysmCenter": [
+      [
+        -29.44492513060766,
+        29.27732871775369,
+        222.59035960828325
+      ]
+    ],
+    "AneurysmAnchor": [
+      [
+        -26.327489924593518,
+        32.61659657264784,
+        227.0119041699806
+      ]
+    ],
+    "AneurysmTangentPoint": [
+      [
+        -26.658995663174633,
+        32.26150131536029,
+        226.54172041354934
+      ]
+    ],
+    "AneurysmDirection": [
+      [
+        -0.4903472554581555,
+        -0.5252397306375838,
+        -0.6954730723934701
+      ]
+    ],
+    "AneurysmRadialPositionInput": [
+      0.6777228173805366
+    ],
+    "AneurysmProtrusionFraction": [
+      0.9717076912516175
+    ],
+    "AneurysmOverlapMM": [
+      0.321487989446118
+    ],
+    "AneurysmMinProtrusionFraction": [
+      0.1
+    ],
+    "AneurysmMinOverlapMM": [
+      0.05253282485538522
+    ],
+    "AneurysmDistanceSampled": [
+      0.3296975743071876
+    ]
+  },
+  "case_id": "case_000002",
+  "phantom_name": "xcat_male_pt163",
+  "model_transform": {
+    "rotation_degrees_xyz": [
+      -7.310573762091872,
+      1.1670316490489192,
+      -2.663374737279966
+    ],
+    "translation_xyz": [
+      1.0561258153405184,
+      -9.387874586611263,
+      6.303966077840823
+    ],
+    "scale_factor": 0.9517858622231397,
+    "center_xyz": [
+      6.132389916666675,
+      205.9267103983155,
+      21.783640633429904
+    ]
+  },
+  "segments": [
+    {
+      "branch_id": 74,
+      "branch_name": "mid_basilar",
+      "radius_mm": 1.1171011713010608,
+      "line_cells": [
+        0
+      ]
+    },
+    {
+      "branch_id": 1,
+      "branch_name": "vertebral_left",
+      "radius_mm": 1.5733576129142983,
+      "line_cells": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "branch_id": 2,
+      "branch_name": "vertebral_right",
+      "radius_mm": 1.8511327826796704,
+      "line_cells": [
+        5
+      ]
+    },
+    {
+      "branch_id": 3,
+      "branch_name": "posterior_inferior_cerebellar_right",
+      "radius_mm": 0.6807932306473766,
+      "line_cells": [
+        6
+      ]
+    },
+    {
+      "branch_id": 4,
+      "branch_name": "anterior_inferior_cerebellar_left",
+      "radius_mm": 0.6596548217975544,
+      "line_cells": [
+        7
+      ]
+    },
+    {
+      "branch_id": 5,
+      "branch_name": "anterior_inferior_cerebellar_right",
+      "radius_mm": 0.9828658573978266,
+      "line_cells": [
+        8
+      ]
+    },
+    {
+      "branch_id": 6,
+      "branch_name": "superior_cerebellar_left",
+      "radius_mm": 0.6720618425692625,
+      "line_cells": [
+        9
+      ]
+    },
+    {
+      "branch_id": 7,
+      "branch_name": "superior_cerebellar_right",
+      "radius_mm": 0.6746883250236997,
+      "line_cells": [
+        10,
+        11
+      ]
+    },
+    {
+      "branch_id": 66,
+      "branch_name": "posterior_cerebral_split_P2_left",
+      "radius_mm": 1.1538298655773929,
+      "line_cells": [
+        12,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "branch_id": 65,
+      "branch_name": "posterior_cerebral_split_P1_left",
+      "radius_mm": 0.4491776530768087,
+      "line_cells": [
+        13
+      ]
+    },
+    {
+      "branch_id": 70,
+      "branch_name": "posterior_cerebral_split_P2_right",
+      "radius_mm": 1.5644123014145825,
+      "line_cells": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "branch_id": 69,
+      "branch_name": "posterior_cerebral_split_P1_right",
+      "radius_mm": 1.2498384725299672,
+      "line_cells": [
+        20,
+        21
+      ]
+    },
+    {
+      "branch_id": 10,
+      "branch_name": "medial_occipital_P2_left",
+      "radius_mm": 0.8921942056803669,
+      "line_cells": [
+        22
+      ]
+    },
+    {
+      "branch_id": 11,
+      "branch_name": "medial_occipital_P2_right",
+      "radius_mm": 1.2065663538099096,
+      "line_cells": [
+        23
+      ]
+    },
+    {
+      "branch_id": 12,
+      "branch_name": "lateral_occipital_left",
+      "radius_mm": 0.8687592567000706,
+      "line_cells": [
+        24
+      ]
+    },
+    {
+      "branch_id": 13,
+      "branch_name": "lateral_occipital_right",
+      "radius_mm": 1.2358817570556635,
+      "line_cells": [
+        25,
+        26
+      ]
+    },
+    {
+      "branch_id": 14,
+      "branch_name": "parieto_occipital_left",
+      "radius_mm": 0.7231949481200466,
+      "line_cells": [
+        27,
+        28,
+        29,
+        30,
+        169
+      ]
+    },
+    {
+      "branch_id": 15,
+      "branch_name": "parieto_occipital_right",
+      "radius_mm": 0.9138463608204456,
+      "line_cells": [
+        31,
+        32,
+        170
+      ]
+    },
+    {
+      "branch_id": 16,
+      "branch_name": "calcarine_left",
+      "radius_mm": 0.7456893882537092,
+      "line_cells": [
+        33
+      ]
+    },
+    {
+      "branch_id": 17,
+      "branch_name": "calcarine_right",
+      "radius_mm": 0.9494551266158346,
+      "line_cells": [
+        34
+      ]
+    },
+    {
+      "branch_id": 18,
+      "branch_name": "posterior_communicating_left",
+      "radius_mm": 0.46267088878775275,
+      "line_cells": [
+        35,
+        158
+      ]
+    },
+    {
+      "branch_id": 19,
+      "branch_name": "posterior_communicating_right",
+      "radius_mm": 0.3587395269863958,
+      "line_cells": [
+        36,
+        157
+      ]
+    },
+    {
+      "branch_id": 22,
+      "branch_name": "anterior_cerebral_A1_right",
+      "radius_mm": 0.48289467384078,
+      "line_cells": [
+        40,
+        154
+      ]
+    },
+    {
+      "branch_id": 23,
+      "branch_name": "anterior_cerebral_A2_left",
+      "radius_mm": 1.1371716846241702,
+      "line_cells": [
+        41,
+        153,
+        159
+      ]
+    },
+    {
+      "branch_id": 24,
+      "branch_name": "anterior_cerebral_A2_right",
+      "radius_mm": 0.5908170160165136,
+      "line_cells": [
+        42,
+        155
+      ]
+    },
+    {
+      "branch_id": 25,
+      "branch_name": "medial_frontobasal_left",
+      "radius_mm": 0.7097495427834778,
+      "line_cells": [
+        43,
+        44
+      ]
+    },
+    {
+      "branch_id": 26,
+      "branch_name": "medial_frontobasal_right",
+      "radius_mm": 0.3790172575923062,
+      "line_cells": [
+        45
+      ]
+    },
+    {
+      "branch_id": 27,
+      "branch_name": "pericallosal_left",
+      "radius_mm": 1.0678637181447241,
+      "line_cells": [
+        46,
+        160
+      ]
+    },
+    {
+      "branch_id": 28,
+      "branch_name": "pericallosal_right",
+      "radius_mm": 0.4909100037779975,
+      "line_cells": [
+        47
+      ]
+    },
+    {
+      "branch_id": 29,
+      "branch_name": "frontopolar_left",
+      "radius_mm": 0.6454296230963624,
+      "line_cells": [
+        48,
+        49,
+        162
+      ]
+    },
+    {
+      "branch_id": 30,
+      "branch_name": "frontopolar_right",
+      "radius_mm": 0.3421463358884231,
+      "line_cells": [
+        50,
+        51,
+        163
+      ]
+    },
+    {
+      "branch_id": 39,
+      "branch_name": "middle_cerebral_M1_left",
+      "radius_mm": 1.0635338769062188,
+      "line_cells": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    },
+    {
+      "branch_id": 40,
+      "branch_name": "middle_cerebral_M1_right",
+      "radius_mm": 1.2412968097378458,
+      "line_cells": [
+        80,
+        81
+      ]
+    },
+    {
+      "branch_id": 41,
+      "branch_name": "middle_cerebral_M2_left",
+      "radius_mm": 0.69869357625729,
+      "line_cells": [
+        82
+      ]
+    },
+    {
+      "branch_id": 42,
+      "branch_name": "middle_cerebral_M2_right",
+      "radius_mm": 0.8964011633746507,
+      "line_cells": [
+        83
+      ]
+    },
+    {
+      "branch_id": 43,
+      "branch_name": "middle_cerebral_M3_left",
+      "radius_mm": 0.5464789566172322,
+      "line_cells": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        164,
+        165,
+        166
+      ]
+    },
+    {
+      "branch_id": 44,
+      "branch_name": "middle_cerebral_M3_right",
+      "radius_mm": 0.6617153664026517,
+      "line_cells": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        167,
+        168
+      ]
+    },
+    {
+      "branch_id": 68,
+      "branch_name": "internal_carotid_left_split_infra",
+      "radius_mm": 2.014704689951516,
+      "line_cells": [
+        143
+      ]
+    },
+    {
+      "branch_id": 67,
+      "branch_name": "internal_carotid_left_split_supra",
+      "radius_mm": 1.5690749469990857,
+      "line_cells": [
+        144
+      ]
+    },
+    {
+      "branch_id": 72,
+      "branch_name": "internal_carotid_right_split_infra",
+      "radius_mm": 1.8856172955105484,
+      "line_cells": [
+        145
+      ]
+    },
+    {
+      "branch_id": 71,
+      "branch_name": "internal_carotid_right_split_supra",
+      "radius_mm": 1.6834885978355412,
+      "line_cells": [
+        146,
+        151
+      ]
+    },
+    {
+      "branch_id": 59,
+      "branch_name": "ophthalmic_left",
+      "radius_mm": 0.6523617830998117,
+      "line_cells": [
+        147
+      ]
+    },
+    {
+      "branch_id": 60,
+      "branch_name": "ophthalmic_right",
+      "radius_mm": 0.6782196168189799,
+      "line_cells": [
+        148
+      ]
+    },
+    {
+      "branch_id": 61,
+      "branch_name": "anterior_choroidal_left",
+      "radius_mm": 0.3753520362711089,
+      "line_cells": [
+        149
+      ]
+    },
+    {
+      "branch_id": 62,
+      "branch_name": "anterior_choroidal_right",
+      "radius_mm": 0.3989609100363288,
+      "line_cells": [
+        150
+      ]
+    }
+  ]
+}
