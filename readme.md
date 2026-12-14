@@ -1,4 +1,4 @@
-# XCAT brain artery mesh teaser
+# Brain artery mesh teaser
 
 This preview contains the first 100 synthetic brain artery mesh cases, from `case_000000` through `case_000099`.
 
@@ -12,7 +12,7 @@ Branch diameters in the CSV are twice the recorded vessel radii. When radii vary
 
 ## Methodology
 
-Each mesh starts from the arterial geometry of either an XCAT phantom [1] or the MIDA head and neck model [2]. We extract the arterial centerlines and retain the existing segment labels for XCAT. We label the MIDA centerlines using the same anatomical segments and naming scheme. We then assign segment diameters for mesh generation using the minimum and maximum diameters reported for the corresponding arteries in the literature.
+Each mesh starts from the arterial geometry of either an XCAT phantom [1] or the MIDA head and neck model [2]. We extract the arterial centerlines and retain the existing segment labels for XCAT. We label the MIDA centerlines using the same anatomical segments and naming scheme. We then assign segment diameters for mesh generation using the minimum and maximum diameters reported for the corresponding arteries in the literature. For an application, see Thompson et al. [3], and a technical note is also under way.
 
 ## Limitations
 
@@ -23,6 +23,7 @@ Each mesh starts from the arterial geometry of either an XCAT phantom [1] or the
 
 1. Segars WP, Sturgeon G, Mendonca S, Grimes J, Tsui BMW. 4D XCAT phantom for multimodality imaging research. *Medical Physics*. 2010;37(9):4902–4915. [doi:10.1118/1.3480985](https://doi.org/10.1118/1.3480985)
 2. Iacono MI, Neufeld E, Akinnagbe E, et al. MIDA: A multimodal imaging-based detailed anatomical model of the human head and neck. *PLOS ONE*. 2015;10(4):e0124126. [doi:10.1371/journal.pone.0124126](https://doi.org/10.1371/journal.pone.0124126)
+3. Thomson E et al., TESTA. Under review
 
 ## Disclaimer
 
